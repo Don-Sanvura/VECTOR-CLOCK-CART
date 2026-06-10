@@ -1,0 +1,15 @@
+{
+  "name": "vector-clock-shopping-cart",
+  "version": "1.0.0",
+  "description": "Offline-first shopping cart with vector clock-based merge and operational transforms",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "start": "cd server && npm start",
+    "docker:up": "docker-compose up --build",
+    "docker:down": "docker-compose down -v"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
